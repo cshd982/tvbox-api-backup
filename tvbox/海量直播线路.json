@@ -71,6 +71,12 @@
       "url": "https://gh.927223.xyz/https://raw.githubusercontent.com/Kimentanm/aptv/master/m3u/iptv.m3u",
       "ua": "",
       "source": "海量直播聚合接口"
+    },
+    {
+      "name": "Supprise",
+      "url": "http://gh-proxy.org/raw.githubusercontent.com/Supprise0901/TVBox_live/main/live.txt",
+      "ua": "",
+      "source": "饭太硬"
     }
   ]
 }
